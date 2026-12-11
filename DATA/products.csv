@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price
+P001,Wireless Earbuds,Electronics,5447.9
+P002,Smartwatch,Electronics,7440.5
+P003,Bluetooth Speaker,Electronics,2902.31
+P004,Power Bank,Electronics,6363.56
+P005,Keyboard,Electronics,8158.7
+P006,Mixer Grinder,Home & Kitchen,9670.9
+P007,Water Bottle,Home & Kitchen,3970.63
+P008,Cookware Set,Home & Kitchen,1208.21
+P009,Desk Lamp,Home & Kitchen,3242.32
+P010,Storage Box,Home & Kitchen,6940.09
+P011,Sneakers,Fashion,8098.72
+P012,T-Shirt,Fashion,10448.5
+P013,Backpack,Fashion,4241.64
+P014,Jeans,Fashion,6157.99
+P015,Wallet,Fashion,3425.61
+P016,SQL Handbook,Books,201.88
+P017,Python Basics,Books,5708.72
+P018,Data Analytics Guide,Books,4940.38
+P019,Novel,Books,10723.08
+P020,Finance Book,Books,11463.99
+P021,Face Wash,Beauty,10580.79
+P022,Moisturizer,Beauty,7059.52
+P023,Sunscreen,Beauty,2566.22
+P024,Hair Oil,Beauty,366.64
+P025,Perfume,Beauty,200.91
+P026,Yoga Mat,Sports,9706.95
+P027,Skipping Rope,Sports,6794.61
+P028,Dumbbells,Sports,10667.29
+P029,Cricket Bat,Sports,10081.23
+P030,Football,Sports,6794.74
