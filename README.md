@@ -96,7 +96,6 @@ To strengthen practical SQL skills and understand how relational databases can b
 
 Aspiring Data Analyst | SQL | Excel | Python | Power BI
 
-- GitHub: [Snehasishkhan](https://github.com/Snehasishkhan)
 - LinkedIn: [Snehasish Khan](https://www.linkedin.com/in/snehasish-khan-069737332/)
 
 [GitHub Profile](https://github.com/Snehasishkhan)
